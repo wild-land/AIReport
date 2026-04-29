@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 智能报表助手</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="main-layout">
+        <!-- 侧边栏 -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <button id="new-chat-btn" class="new-chat-btn">＋ 新建对话</button>
+            </div>
+            <div id="history-list" class="history-list">
+                <!-- 历史会话列表 -->
+            </div>
+        </div>
+
+        <!-- 主聊天区域 -->
+        <div class="app-container">
+            <header class="app-header">
+                <h2>AI 智能报表助手</h2>
+                <div id="connection-status" class="status-indicator">就绪</div>
+            </header>
+            
+            <div id="chat-container" class="chat-container">
+                <!-- 消息流将在这里动态生成 -->
+                <div class="message-row ai-row">
+                    <div class="message-content ai-message">
+                        您好！我是您的 AI 报表助手。<br>
+                        您可以试着对我说：“统计过去一周各门店的订单金额”。
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="输入您的报表需求..." autocomplete="off">
+                    <button id="send-btn">发送</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="js/app.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+/* Global Reset */
+body {
+  margin: 0;
+  font-family: 'PingFang SC', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.login-page {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #fff;
+}
+
+/* --- Left Side: Visual --- */
+.login-visual {
+  flex: 1.5;
+  /* Wider left side */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* Content at bottom */
+  padding: 80px;
+  color: #fff;
+}
+
+/* Dark overlay for text readability */
+.login-visual::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, rgba(15, 23, 42, 0.1) 0%, rgba(15, 23, 42, 0.8) 100%);
+  z-index: 1;
+}
+
+.visual-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.brand-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  padding: 6px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.visual-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.visual-content p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+/* --- Right Side: Form --- */
+.login-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  padding: 40px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-header {
+  text-align: left;
+  /* Branding requirement usually prefers left align or center, let's go left for modern look */
+  margin-bottom: 40px;
+}
+
+.login-header h2 {
+  font-size: 2rem;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+  font-weight: 700;
+}
+
+.login-header p {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input {
+  padding: 14px 16px;
+  border: 1px solid #cbd5e1 !important;
+  /* Force border visibility */
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s;
+  background-color: #f8fafc;
+  color: #0f172a !important;
+  /* Force text color */
+  color-scheme: light;
+  /* Ensure light mode controls */
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #2563eb !important;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #94a3b8;
+}
+
+.error-message {
+  background: #fef2f2;
+  color: #ef4444;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  border: 1px solid #fee2e2;
+}
+
+.submit-btn {
+  background: #0f172a;
+  /* Solid dark color for business professionalism */
+  color: #ffffff;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+
+.submit-btn:hover {
+  background: #1e293b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 32px;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0 4px;
+  font-size: 0.9rem;
+}
+
+.switch-btn:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-visual {
+    display: none;
+    /* Hide visual on smaller screens or stack? User asked for split screen, but on mobile split is bad. Hiding visual is standard or stacking. */
+  }
+
+  .login-form-side {
+    flex: 1;
+  }
+}

@@ -1,0 +1,9 @@
+CREATE TABLE client_info (
+    ID bigint COMMENT '主键',
+    NickName varchar(50) COMMENT '用户名',
+    Phone varchar(50) COMMENT '手机号',
+    Province varchar(50) COMMENT '省份',
+    City varchar(50) COMMENT '城市',
+    County varchar(50) COMMENT '区县',
+    CreateTime datetime(3) COMMENT '注册时间'
+) COMMENT '用户信息';

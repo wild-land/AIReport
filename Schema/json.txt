@@ -1,0 +1,144 @@
+﻿{
+  "TableName": "biz_rescue",
+  "TableComment": "救援单",
+  "Columns": [
+    {
+      "Field": "ID",
+      "Type": "int",
+      "Description": "主键"
+    },
+    {
+      "Field": "OrderMonth",
+      "Type": "datetime(3)",
+      "Description": "下单时间"
+    },
+    {
+      "Field": "ReserveTime",
+      "Type": "datetime(3)",
+      "Description": "预约时间"
+    },
+    {
+          "Field": "ClientID",
+          "Type": "bigint",
+          "Description": "用户id"
+        },
+    {
+      "Field": "StoreID",
+      "Type": "bigint",
+      "Description": "门店id"
+    },
+    {
+      "Field": "StoreName",
+      "Type": "varchar(50)",
+      "Description": "门店名称"
+    },
+    {
+      "Field": "StoreUserID",
+      "Type": "bigint",
+      "Description": "师傅id"
+    },
+    {
+      "Field": "StoreUserName",
+      "Type": "varchar(50)",
+      "Description": "师傅名称"
+    },
+    {
+      "Field": "AssignedTime",
+      "Type": "datetime(3)",
+      "Description": "派单时间"
+    },
+    {
+      "Field": "AcceptanceTime",
+      "Type": "datetime(3)",
+      "Description": "接单时间"
+    },
+    {
+      "Field": "AcceptanceUseTime",
+      "Type": "int",
+      "Description": "接单用时"
+    },
+    {
+      "Field": "CallTime",
+      "Type": "datetime(3)",
+      "Description": "联系用户时间"
+    },
+    {
+      "Field": "ResponseUseTime",
+      "Type": "int",
+      "Description": "响应用时"
+    },
+    {
+      "Field": "DepartureTime",
+      "Type": "datetime(3)",
+      "Description": "出发时间"
+    },
+    {
+      "Field": "ArrivalTime",
+      "Type": "datetime(3)",
+      "Description": "到达时间"
+    },
+    {
+      "Field": "DistanceUseTime",
+      "Type": "int",
+      "Description": "路程时间"
+    },
+    {
+      "Field": "CompleteTime",
+      "Type": "datetime(3)",
+      "Description": "服务完成时间"
+    },
+    {
+      "Field": "ServiceUseTime",
+      "Type": "int",
+      "Description": "服务用时"
+    },
+    {
+      "Field": "OrderAmount",
+      "Type": "decimal(20, 2)",
+      "Description": "订单金额"
+    }
+  ]
+}
+
+
+{
+  "TableName": "client_info",
+  "TableComment": "救援失效明细",
+  "Columns": [
+    {
+      "Field": "ID",
+      "Type": "bigint",
+      "Description": "主键"
+    },
+    {
+      "Field": "NickName",
+      "Type": "varchar(50)",
+      "Description": "用户名"
+    },
+    {
+      "Field": "Phone",
+      "Type": "varchar(50)",
+      "Description": "手机号"
+    },
+    {
+      "Field": "Province",
+      "Type": "varchar(50)",
+      "Description": "省份"
+    },
+    {
+      "Field": "City",
+      "Type": "varchar(50)",
+      "Description": "城市"
+    },
+    {
+      "Field": "County",
+      "Type": "varchar(50)",
+      "Description": "区县"
+    },
+    {
+      "Field": "CreateTime",
+      "Type": "datetime(3)",
+      "Description": "注册时间"
+    }
+  ]
+}

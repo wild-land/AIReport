@@ -1,0 +1,21 @@
+CREATE TABLE biz_rescue (
+    ID int COMMENT '主键',
+    OrderMonth datetime(3) COMMENT '下单时间',
+    ReserveTime datetime(3) COMMENT '预约时间',
+    ClientID bigint COMMENT '用户id',
+    StoreID bigint COMMENT '门店id',
+    StoreName varchar(50) COMMENT '门店名称',
+    StoreUserID bigint COMMENT '师傅id',
+    StoreUserName varchar(50) COMMENT '师傅名称',
+    AssignedTime datetime(3) COMMENT '派单时间',
+    AcceptanceTime datetime(3) COMMENT '接单时间',
+    AcceptanceUseTime int COMMENT '接单用时',
+    CallTime datetime(3) COMMENT '联系时间',
+    ResponseUseTime int COMMENT '响应用时',
+    DepartureTime datetime(3) COMMENT '出发时间',
+    ArrivalTime datetime(3) COMMENT '到达时间',
+    DistanceUseTime int COMMENT '路程时间',
+    CompleteTime datetime(3) COMMENT '服务完成时间',
+    ServiceUseTime int COMMENT '服务用时',
+    OrderAmount decimal(20, 2) COMMENT '订单金额'
+) COMMENT '救援单';

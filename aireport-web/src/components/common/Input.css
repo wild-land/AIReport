@@ -1,0 +1,76 @@
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+}
+
+.input-label {
+    font-size: 14px;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.input-field {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 4px 11px;
+    color: rgba(0, 0, 0, 0.88);
+    font-size: 14px;
+    line-height: 1.5714285714285714;
+    list-style: none;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    min-width: 0;
+    background-color: #ffffff;
+    background-image: none;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-base);
+    transition: all 0.2s;
+    height: 32px;
+}
+
+.input-field:placeholder-shown {
+    text-overflow: ellipsis;
+}
+
+.input-field:hover {
+    border-color: var(--primary-hover);
+    border-right-width: 1px;
+}
+
+.input-field:focus {
+    border-color: var(--primary-hover);
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+    outline: 0;
+}
+
+.input-field:disabled {
+    color: rgba(0, 0, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0.04);
+    border-color: #d9d9d9;
+    box-shadow: none;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+.input-field--error {
+    border-color: var(--error-color);
+}
+
+.input-field--error:hover {
+    border-color: var(--error-color);
+}
+
+.input-field--error:focus {
+    border-color: var(--error-color);
+    box-shadow: 0 0 0 2px rgba(255, 38, 5, 0.06);
+}
+
+.input-error-msg {
+    color: var(--error-color);
+    font-size: 12px;
+    min-height: 20px;
+}

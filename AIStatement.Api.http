@@ -1,0 +1,6 @@
+@AIStatement.Api_HostAddress = http://localhost:5068
+
+GET {{AIStatement.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
